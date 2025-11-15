@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Truth or Dare Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Truth or Dare</h1>
+        
+        <div id="welcome-screen" class="screen active">
+            <p class="subtitle">Choose your challenge!</p>
+            <div class="button-group">
+                <button id="truth-btn" class="game-btn truth-btn">Truth</button>
+                <button id="dare-btn" class="game-btn dare-btn">Dare</button>
+            </div>
+        </div>
+
+        <div id="challenge-screen" class="screen">
+            <div id="challenge-card" class="challenge-card">
+                <h2 id="challenge-type"></h2>
+                <p id="challenge-text"></p>
+            </div>
+            <button id="next-btn" class="next-btn">Next Round</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
